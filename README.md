@@ -1,6 +1,6 @@
 # Line follower robot: three brains, one track
 
-The complete code from the RoboFeat video **"Build Your Own Line Follower Robot, Then Make It FAST"**.
+The complete code from the RoboFeat video **"Build a Line Follower Robot and Make It FAST | Webots Python Tutorial"**.
 One Python file builds a table, a line and a small robot in the free simulator Webots, and drives it. You choose the brain.
 
 ## What you need
